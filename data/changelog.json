@@ -2,6 +2,27 @@
  "note": "Dated log of changes to the tax tables and reference data behind paysums. Appended by the weekly cloud routine (every change cites its source) and by hand for structural additions. Automated weekly/yearly refreshes (mortgage rates, FX, rents, home values, local sales tax averages) are listed once with their schedule, not per run.",
  "entries": [
   {
+   "date": "2026-12-07",
+   "area": "France",
+   "change": "The French minimum wage used on the SMIC pages rises from \u20ac1,867.02 to \u20ac1,897.35 gross a month, after the hourly SMIC went from \u20ac12.31 to \u20ac12.51 on 1 December 2026 \u2014 a month earlier than the usual 1 January rise. On 35 hours a week that is \u20ac1,501.94 net a month instead of \u20ac1,477.93.",
+   "source": "D\u00e9cret n\u00b0 2026-1082 du 25 novembre 2026 portant rel\u00e8vement du salaire minimum de croissance (JORF n\u00b0 276 du 26 novembre 2026); travail-emploi.gouv.fr; urssaf.fr",
+   "effective": "2026-12-01"
+  },
+  {
+   "date": "2026-12-07",
+   "area": "Canada",
+   "change": "The Qu\u00e9bec Pension Plan employee rate for 2026 is corrected from 6.40% to 6.30% \u2014 a base rate of 5.30% plus the first additional rate of 1.00% \u2014 so the most a Qu\u00e9bec worker contributes falls from $4,550.40 to $4,479.30 on the $71,100 of earnings between the $3,500 exemption and the $74,600 ceiling. The second additional contribution is unchanged at 4% to $85,000, a maximum of $416.",
+   "source": "Retraite Qu\u00e9bec, Montants des prestations et donn\u00e9es de base 2026; Revenu Qu\u00e9bec, Maximum des gains admissibles et taux de cotisation au R\u00e9gime de rentes du Qu\u00e9bec",
+   "effective": "2026-01-01"
+  },
+  {
+   "date": "2026-12-07",
+   "area": "Canada",
+   "change": "The Qu\u00e9bec parental insurance deduction for 2026 is corrected from 0.494% of the first $101,000 of wages to 0.430% of the first $103,000, the rate having been cut by 13% for 2026. The most a worker pays for the year falls from $498.94 to $442.90.",
+   "source": "Qu\u00e9bec.ca, Taux de cotisations au R\u00e9gime qu\u00e9b\u00e9cois d'assurance parentale; Qu\u00e9bec.ca, Revenu maximal assurable aux fins du RQAP",
+   "effective": "2026-01-01"
+  },
+  {
    "date": "2026-11-30",
    "area": "US state payroll deductions",
    "change": "Minnesota Paid Leave premiums are now capped at $185,000 of wages for 2026 instead of $184,500. Minnesota law caps the premium at the Social Security wage base rounded to the nearest $1,000, so the $184,500 base gives a $185,000 cap; the employee rate is unchanged at 0.44%, and the most an employee can pay in 2026 rises from $811.80 to $814.00.",
